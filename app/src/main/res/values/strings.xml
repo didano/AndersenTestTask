@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ABCTask</string>
+    <string name="search_title">Search</string>
+    <string name="list_items_with_arg">List %1$d (%2$d items)</string>
+    <string name="no_characters_found_label">No characters found.</string>
+    <string name="statistics_title">Statistics</string>
+    <string name="total_items_args">Total items: %1$d</string>
+    <string name="no_data">No data</string>
+    <string name="top_characters_args">Top characters:\n</string>
+</resources>

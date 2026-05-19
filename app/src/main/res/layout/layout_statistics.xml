@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/spacing_24"
+    android:paddingTop="@dimen/spacing_16"
+    android:paddingBottom="@dimen/spacing_24">
+
+    <View
+        android:layout_width="@dimen/spacing_32"
+        android:layout_height="@dimen/spacing_4"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/spacing_24"
+        android:background="@drawable/bg_drag_handle" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/spacing_16"
+        android:text="@string/statistics_title"
+        android:textColor="@android:color/black"
+        android:textSize="@dimen/text_size_title"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvItemCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/spacing_12"
+        android:textColor="@color/stats_text"
+        android:textSize="@dimen/text_size_body"
+        tools:text="Total items: 10" />
+
+    <TextView
+        android:id="@+id/tvTopCharacters"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="@dimen/spacing_4"
+        android:textColor="@color/stats_text"
+        android:textSize="@dimen/text_size_body"
+        tools:text="Top characters:\n1. 'a' (5)\n2. 'b' (3)" />
+
+</LinearLayout>
